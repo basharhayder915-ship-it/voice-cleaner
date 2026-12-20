@@ -19,8 +19,8 @@ service = st.selectbox(
 
 uploaded_file = st.file_uploader(
     "ارفعي الملف الصوتي",
-    type=["mp3", "wav", "m4a", "ogg", "mp4"],
     key="audio_upload"
+)
 )
 
 if uploaded_file is not None:
